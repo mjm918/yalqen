@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.30](https://github.com/YSamed/yalqen/compare/v0.5.29...v0.5.30) (2026-12-18)
+
+
+### Features
+
+* restore split view after a restart and turn on touch id passkeys by default ([#716](https://github.com/YSamed/yalqen/issues/716)) ([7bbd877](https://github.com/YSamed/yalqen/commit/7bbd8774890d2a7c3bcfade497cf078dd02d7bed))
+* show active subtitles in the floating mini player ([#718](https://github.com/YSamed/yalqen/issues/718)) ([8508c85](https://github.com/YSamed/yalqen/commit/8508c859e704d2452304d289c8f8b7c801057b87))
+
 ## [0.5.29](https://github.com/YSamed/yalqen/compare/v0.5.28...v0.5.29) (2026-12-17)
 
 
